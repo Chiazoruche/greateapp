@@ -1,0 +1,6 @@
+{
+  "name": "GSTECH Skill-To-Income App",
+  "description": "An AI business coach for local and international monetization of skills in Nigeria, providing income opportunities, client targeting, pricing suggestions, portfolio templates, and marketing plans.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
